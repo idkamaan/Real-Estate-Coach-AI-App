@@ -1,0 +1,7 @@
+{
+  "name": "RealEstateCoachAI",
+  "description": "An advanced role-play simulator for training real estate cold callers using Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
